@@ -1,0 +1,31 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Replit specific
+.replit
+.upm
+.local
+.cache
+
+# Development artifacts
+attached_assets
+check-callback.md
+whoop-oauth-test
+whoop-oauth-test.tar.gz
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode
+.idea
